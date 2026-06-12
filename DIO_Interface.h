@@ -24,8 +24,8 @@ u8 DIO_u8GetPinVal(u8 Copy_u8Port,u8 Copy_u8Pin);
 #define PIN_VAL_HIGH 1
 #define PIN_VAL_LOW 0
 
-#define PORT_Val_OUT 0xff
-#define PORT_Val_IN 0x00
+#define PORT_Val_HIGH 0xff
+#define PORT_Val_LOW 0x00
 
 #define PORT_Dir_OUT 0xff
 #define PORT_Dir_IN 0x00
